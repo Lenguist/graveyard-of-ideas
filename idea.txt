@@ -1,0 +1,78 @@
+GRAVEYARD OF IDEAS
+==================
+A searchable archive of abandoned hackathon projects and forgotten research directions.
+
+
+THE CONCEPT
+-----------
+Most ideas don't die because they were bad. They die because of time, circumstance,
+team dynamics, scope creep, or just the brutal 24-hour clock of a hackathon. But the
+bones are still there — the spark that started them, the problem they were trying to
+solve, the half-working prototype left in a GitHub repo nobody visits.
+
+This site is for necromancers. Gravediggers. People who believe that just because
+something was abandoned doesn't mean it has nothing left to give. You dig through the
+graves, find something worth reviving, and bring it back.
+
+
+TWO SECTIONS
+------------
+
+1. PROJECTS (Devpost)
+   Abandoned hackathon submissions scraped from Devpost. Each entry is a "grave" —
+   a project that was built in a weekend, submitted, and then never touched again.
+   The graveyard lets you browse and search them, see what problem they were attacking,
+   what tech they used, and why they stopped.
+
+   Each project will eventually have a "genealogy" view: what led to it, what came
+   after it (if anything), and what the abandonment story looks like. Did the team
+   graduate? Did someone else build the same thing better? Did the API they depended
+   on shut down?
+
+2. RESEARCH (Coming Soon)
+   The research graveyard is for ideas that got left behind by the march of progress.
+   Examples:
+   - LSTMs and Gated Recurrent Networks, made largely obsolete by the Transformer
+   - Generative grammar and formal syntax, sidelined by statistical and neural NLP
+   - Symbolic AI / expert systems, abandoned when neural nets proved more practical
+   - Capsule Networks, proposed as a CNN fix that never caught on at scale
+
+   The goal is to document not just what was abandoned but WHY — what was the
+   paradigm shift that killed it, what problems it was trying to solve, and whether
+   those problems were actually solved or just buried under new assumptions.
+   Sometimes an idea is ahead of its time. Sometimes the thing that killed it will
+   eventually be killed itself, and the old idea becomes relevant again.
+
+
+THE INTERFACE
+-------------
+Oregon Trail pixel art aesthetic. Dark background, amber text, pixelated tombstones.
+A graveyard at night. Stars twinkling, fog drifting, candles flickering.
+
+- Search bar to dig through the graves
+- "I'm Feeling Lucky" button for random discovery
+- Each project is a tombstone card: name, hackathon, year, tags, and an epitaph
+  (a one-liner on why it was abandoned)
+- Hover on "...to be reawakened again?" and a ghost rises from the graveyard —
+  a small reminder that death is not always permanent
+
+The tone is reverent but also playful. These weren't failures. They were ideas that
+ran out of time. The graveyard treats them with the respect they deserve while
+acknowledging the dark humor of a weekend project cemetery.
+
+
+FUTURE DIRECTIONS
+-----------------
+- Full Devpost scraping / API integration to populate real data
+- Project detail pages with full genealogy trees
+- "Resurrect" feature: flag a project as worth reviving, leave notes
+- Links to original repos, demos, devpost pages
+- Research section with timeline views showing paradigm shifts
+- Contributor mode: if you worked on a buried project, add your side of the story
+- "Haunted" projects: abandoned ideas that influenced something that succeeded later
+
+
+THE NAME
+--------
+Graveyard of Ideas. Every idea dies twice: once when it's abandoned, and once when
+it's forgotten. This site is a stay against the second death.
